@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Appointment - Healthcare Appointment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Book Appointment</h1>
+  </header>
+
+  <main>
+    <div id="doctorDetails" class="doctor-details" role="region" aria-label="Doctor information">
+      <!-- Doctor details will be dynamically inserted here -->
+    </div>
+
+    <div id="messageContainer"></div>
+
+    <section class="calendar-section" aria-labelledby="calendarTitle">
+      <h3 id="calendarTitle">Select Date</h3>
+      <div class="calendar-header">
+        <button class="calendar-nav-btn" id="prevMonth" aria-label="Previous month">←</button>
+        <div class="calendar-month-year" id="monthYear" aria-live="polite"></div>
+        <button class="calendar-nav-btn" id="nextMonth" aria-label="Next month">→</button>
+      </div>
+      <div class="calendar-grid" id="calendarGrid" role="grid" aria-label="Calendar">
+        <!-- Calendar days will be dynamically inserted here -->
+      </div>
+    </section>
+
+    <section class="time-slots-section" aria-labelledby="timeSlotsTitle">
+      <h3 id="timeSlotsTitle">Select Time Slot</h3>
+      <div id="timeSlotsContainer">
+        <p class="empty-state">Please select a date to view available time slots.</p>
+      </div>
+    </section>
+
+    <div class="text-center">
+      <button class="btn btn-primary" id="confirmBtn" aria-label="Confirm appointment">
+        Confirm Appointment
+      </button>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Bottom navigation">
+    <div class="bottom-nav-items">
+      <a href="index.html" class="bottom-nav-item" aria-label="Home">
+        <span>🏠</span>
+        <span>Home</span>
+      </a>
+      <a href="history.html" class="bottom-nav-item" aria-label="Appointment History">
+        <span>📅</span>
+        <span>History</span>
+      </a>
+    </div>
+  </nav>
+
+  <script src="data.js"></script>
+  <script src="book.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Appointment History - Healthcare Appointment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Appointment History</h1>
+  </header>
+
+  <main>
+    <h2 class="page-title">My Appointments</h2>
+
+    <div id="messageContainer"></div>
+
+    <div id="appointmentsContainer" role="region" aria-label="Appointment history">
+      <div class="loading">Loading appointments...</div>
+    </div>
+  </main>
+
+  <nav class="bottom-nav" aria-label="Bottom navigation">
+    <div class="bottom-nav-items">
+      <a href="index.html" class="bottom-nav-item" aria-label="Home">
+        <span>🏠</span>
+        <span>Home</span>
+      </a>
+      <a href="history.html" class="bottom-nav-item active" aria-label="Appointment History">
+        <span>📅</span>
+        <span>History</span>
+      </a>
+    </div>
+  </nav>
+
+  <script src="history.js"></script>
+</body>
+</html>
